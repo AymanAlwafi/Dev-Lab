@@ -85,6 +85,25 @@ a { text-decoration: none; color: inherit; }
 .nav-links a:hover { color: var(--accent); }
 .nav-links a:hover::after { width: 100%; }
 
+/* Resume button in nav */
+.nav-resume-btn {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--accent) !important;
+    background: rgba(99, 179, 237, 0.08);
+    border: 1px solid rgba(99, 179, 237, 0.3);
+    padding: 5px 12px;
+    border-radius: 3px;
+    letter-spacing: 0.06em;
+    transition: background 0.2s, border-color 0.2s, color 0.2s !important;
+}
+.nav-resume-btn::after { display: none !important; }
+.nav-resume-btn:hover {
+    background: rgba(99, 179, 237, 0.16) !important;
+    border-color: rgba(99, 179, 237, 0.6) !important;
+    color: var(--accent) !important;
+}
+
 /* ── HERO ────────────────────────────────── */
 .hero {
     padding: clamp(3.5rem, 9vw, 6.5rem) clamp(1.5rem, 5vw, 4rem) clamp(2.5rem, 5vw, 4rem);
@@ -125,7 +144,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .hero-bio {
-    font-size: clamp(14px, 1.8vw, 16px);
+    font-size: clamp(15px, 1.8vw, 17px);
     color: var(--muted);
     max-width: 520px;
     line-height: 1.8;
@@ -260,7 +279,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .card-desc {
-    font-size: 13px;
+    font-size: 14px;
     color: var(--muted);
     line-height: 1.65;
     flex: 1;
@@ -390,7 +409,7 @@ a { text-decoration: none; color: inherit; }
 }
 
 .content-block p {
-    font-size: 14px;
+    font-size: 15px;
     color: var(--muted);
     line-height: 1.8;
     margin-bottom: 0.9rem;
@@ -404,7 +423,7 @@ a { text-decoration: none; color: inherit; }
     gap: 10px;
 }
 .content-block ul li {
-    font-size: 14px;
+    font-size: 15px;
     color: var(--muted);
     padding-left: 20px;
     position: relative;
@@ -559,6 +578,93 @@ footer {
     transition: color 0.2s;
 }
 .footer-links a:hover { color: var(--accent); }
+
+/* ── PREVIEW PEEK BLOCK (real-estate.html) ── */
+.preview-block {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+    transition: border-color 0.25s;
+}
+.preview-block:hover { border-color: var(--border-hover); }
+
+.preview-iframe-wrap {
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    background: var(--surface2);
+    border-bottom: 1px solid var(--border);
+}
+.preview-iframe-wrap iframe {
+    width: 200%;
+    height: 200%;
+    transform: scale(0.5);
+    transform-origin: top left;
+    pointer-events: none;
+    border: none;
+}
+.preview-fade {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    background: linear-gradient(to bottom, transparent, var(--surface));
+}
+
+.preview-label {
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+.preview-label-text { flex: 1; }
+.preview-eyebrow {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+.preview-title {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+.preview-url {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+}
+.preview-arrow {
+    font-size: 20px;
+    color: var(--accent);
+    opacity: 0.6;
+    transition: opacity 0.2s, transform 0.2s;
+    flex-shrink: 0;
+}
+.preview-block:hover .preview-arrow {
+    opacity: 1;
+    transform: translate(3px, -3px);
+}
+.preview-caption {
+    padding: 10px 24px 14px;
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    border-top: 1px solid var(--border);
+}
 
 /* ── RESPONSIVE ──────────────────────────── */
 @media (max-width: 640px) {
