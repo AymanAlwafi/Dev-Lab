@@ -7,19 +7,19 @@
 }
 
 :root {
-    /* light is the default; dark overrides below */
-    --bg: #f7f8fa;
-    --surface: #ffffff;
-    --surface2: #eef1f5;
-    --border: rgba(15, 23, 42, 0.1);
-    --border-hover: rgba(43, 108, 176, 0.4);
-    --accent: #2b6cb0;
-    --accent2: #2c7a7b;
-    --text: #1a202c;
-    --muted: #4a5568;
-    --heading: #0f172a;
-    --nav-bg: rgba(247, 248, 250, 0.88);
-    --fg-rgb: 15, 23, 42;
+    /* light is the default (warm cream, all text >= WCAG AA); dark overrides below */
+    --bg: #f4efe6;
+    --surface: #faf7f1;
+    --surface2: #ece5d8;
+    --border: rgba(60, 45, 25, 0.14);
+    --border-hover: rgba(44, 90, 133, 0.4);
+    --accent: #2c5a85;
+    --accent2: #2d6a64;
+    --text: #2b2620;
+    --muted: #5a5046;
+    --heading: #1f1a14;
+    --nav-bg: rgba(244, 239, 230, 0.9);
+    --fg-rgb: 60, 45, 25;
     --mono: 'Space Mono', monospace;
     --sans: 'DM Sans', sans-serif;
 }
