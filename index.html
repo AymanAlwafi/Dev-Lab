@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Ayman Alwafi — developer building lightweight tools and Discord bots.">
+    <meta name="description" content="Ayman Alwafi — IT specialist and full-stack developer in Khobar, Saudi Arabia. Business systems, websites and automation.">
     <title>Ayman Alwafi — Dev Lab</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,29 +14,69 @@
         <a href="index.html" class="nav-logo">Ayman<span>.dev</span></a>
         <ul class="nav-links">
             <li><a href="index.html">home</a></li>
+            <li><a href="#experience">experience</a></li>
             <li><a href="#projects">projects</a></li>
+            <li><a href="#work-with-me">hire me</a></li>
             <li><a href="https://github.com/AymanAlwafi" target="_blank">github</a></li>
-            <li><a href="Ayman_CV1.pdf" download class="nav-resume-btn">resume ↓</a></li>
+            <li><a href="Ayman_Alwafi_CV2026.pdf" download class="nav-resume-btn">resume ↓</a></li>
         </ul>
     </nav>
 
     <!-- HERO -->
     <section class="hero">
-        <div class="hero-eyebrow">Software Developer</div>
-        <h1>Hi, I'm <em>Ayman Alwafi</em> —<br>I build practical, data-driven software.</h1>
+        <div class="hero-eyebrow">IT Specialist · Full-Stack Developer</div>
+        <h1>Hi, I'm <em>Ayman Alwafi</em> —<br>I build software that runs real businesses.</h1>
         <p class="hero-bio">
-            Senior CIS student focused on building useful applications —
-             from web projects to automation tools and bots.
-             Interested in data science and AI, and always looking for 
-             opportunities to learn and solve real-world problems.
+            CIS graduate (IAU, 2026) based in Khobar. I build and run internal business systems
+            and IT infrastructure at a Saudi exhibitions and events company: operations, CRM,
+            warehouse and single sign-on, deployed on AWS with automated CI/CD.
+            I also build websites for small businesses.
         </p>
         <div class="hero-tags">
             <span class="tag">Python</span>
-            <span class="tag">Data Science</span>
-            <span class="tag">Web Dev</span>
+            <span class="tag">Flask / FastAPI</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">SQL &amp; MongoDB</span>
+            <span class="tag">AWS / Linux</span>
+            <span class="tag">Web Scraping</span>
             <span class="tag">Machine Learning</span>
         </div>
     </section>
+
+    <!-- EXPERIENCE -->
+    <div class="section-divider" id="experience">
+        <div class="section-divider-inner">
+            <span class="section-label">experience</span>
+            <div class="section-line"></div>
+        </div>
+    </div>
+
+    <div class="home-section">
+        <div class="content-block">
+            <h2>IT Specialist — Dan Group (DanEvent)</h2>
+            <div class="role-meta">Aug 2026 – present · Khobar, Saudi Arabia</div>
+            <ul>
+                <li>Own the company's internal software and IT operations, from requirements to delivery and support.</li>
+                <li>Operations and task management system (Flask) for assigning, tracking and reviewing sales teams' daily tasks and client visits.</li>
+                <li>Lead generation and CRM platform (Python, Flask, Playwright): 40+ scrapers collect exhibitors from upcoming Saudi trade shows into a bilingual Arabic/English dashboard with role-based access and audit logging.</li>
+                <li>Warehouse management system (Node.js, Express, MongoDB Atlas) tracking event equipment through preparation, delivery, return and inspection.</li>
+                <li>Single sign-on service (FastAPI, RS256 JWT) with per-app roles, plus an event registration and check-in system with QR badges and offline gate scanning.</li>
+                <li>Production infrastructure on AWS Lightsail (Ubuntu, nginx, PM2, Let's Encrypt) with GitHub Actions auto-deploys.</li>
+            </ul>
+        </div>
+        <div class="content-block">
+            <h2>Software Development Intern (Co-op) — Dan Group</h2>
+            <div class="role-meta">Jun 2026 – Aug 2026</div>
+            <p>Delivered first versions of five internal systems from requirements to production.</p>
+        </div>
+        <div class="content-block">
+            <h2>Education &amp; certifications</h2>
+            <ul>
+                <li>B.S. Computer Information Systems — Imam Abdulrahman Bin Faisal University (2022 – 2026)</li>
+                <li>NVIDIA Deep Learning Institute · IBM SkillsBuild Data Fundamentals · SDAIA Fundamentals of AI</li>
+            </ul>
+        </div>
+    </div>
 
     <!-- PROJECTS -->
     <div class="section-divider" id="projects">
@@ -47,6 +87,53 @@
     </div>
 
     <div class="projects-grid">
+
+        <!-- Law Office Website -->
+        <a class="card" href="https://abdullahsulaym.com" target="_blank" rel="noopener">
+            <div class="card-img-wrap">
+                <div style="font-family:var(--mono);font-size:22px;font-weight:700;color:var(--accent);">عربي · RTL</div>
+                <span class="card-badge">live</span>
+            </div>
+            <div class="card-body">
+                <div class="card-title">
+                    Law Office Website
+                    <span class="card-arrow">↗</span>
+                </div>
+                <p class="card-desc">
+                    Arabic-first, right-to-left site for a Saudi law office: practice areas, licenses,
+                    partners, and call / WhatsApp consultation buttons. On the firm's own domain.
+                </p>
+                <div class="card-tags">
+                    <span class="card-tag">HTML/CSS</span>
+                    <span class="card-tag">JavaScript</span>
+                    <span class="card-tag">Netlify</span>
+                </div>
+            </div>
+        </a>
+
+        <!-- Bone Fracture Detection -->
+        <div class="card">
+            <div class="card-img-wrap">
+                <div style="display:flex;flex-direction:column;align-items:center;gap:10px;">
+                    <div style="font-family:var(--mono);font-size:28px;font-weight:700;color:var(--accent);letter-spacing:-1px;">4,000+</div>
+                    <div style="font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:0.1em;">X-RAY IMAGES</div>
+                </div>
+                <span class="card-badge">ML</span>
+            </div>
+            <div class="card-body">
+                <div class="card-title">Bone Fracture Detection</div>
+                <p class="card-desc">
+                    Graduation project: hybrid CNN + SVM classifier on two public X-ray datasets,
+                    outperforming DenseNet121 and an MLP head, with Grad-CAM explainability.
+                </p>
+                <div class="card-tags">
+                    <span class="card-tag">Python</span>
+                    <span class="card-tag">CNN</span>
+                    <span class="card-tag">SVM</span>
+                    <span class="card-tag">Grad-CAM</span>
+                </div>
+            </div>
+        </div>
 
         <!-- Online Notifier card -->
         <a class="card" href="online-notifier.html">
@@ -97,22 +184,32 @@
             </div>
         </a>
 
-        <!-- Coming soon ghost card -->
-        <div class="card card-ghost">
-            <div class="card-img-wrap">
-                <div class="ghost-icon">+</div>
-            </div>
-            <div class="card-body">
-                <div class="card-title">Coming soon</div>
-                <p class="card-desc">Next project in the works…</p>
-            </div>
-        </div>
+    </div>
 
+    <!-- WORK WITH ME -->
+    <div class="section-divider" id="work-with-me">
+        <div class="section-divider-inner">
+            <span class="section-label">work with me</span>
+            <div class="section-line"></div>
+        </div>
+    </div>
+
+    <div class="home-section">
+        <div class="content-block">
+            <h2>Freelance web services</h2>
+            <p>I help small businesses in Saudi Arabia get online and save time:</p>
+            <ul>
+                <li>Arabic-first, mobile-friendly websites on your own domain, with call and WhatsApp buttons.</li>
+                <li>Simple internal tools: dashboards, booking or registration forms, Excel exports.</li>
+                <li>Automation: collecting data from websites and cutting repetitive manual work.</li>
+            </ul>
+            <a class="cta-btn" href="mailto:ayman.yousef.alwafi@gmail.com?subject=Website%20inquiry">get in touch →</a>
+        </div>
     </div>
 
     <!-- FOOTER -->
     <footer>
-        <div class="footer-copy">© 2025 <span>Ayman Alwafi</span></div>
+        <div class="footer-copy">© 2026 <span>Ayman Alwafi</span></div>
         <ul class="footer-links">
             <li><a href="mailto:ayman.yousef.alwafi@gmail.com">email</a></li>
             <li><a href="https://github.com/AymanAlwafi" target="_blank">github</a></li>

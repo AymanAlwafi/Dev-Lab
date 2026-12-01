@@ -668,6 +668,8 @@ footer {
 
 /* ── RESPONSIVE ──────────────────────────── */
 @media (max-width: 640px) {
+    .navbar { height: auto; flex-wrap: wrap; gap: 6px 16px; padding-top: 10px; padding-bottom: 10px; }
+    .nav-links { flex-wrap: wrap; gap: 6px 16px; }
     .hero h1 { font-size: 1.75rem; }
     .projects-grid { grid-template-columns: 1fr; }
     footer { flex-direction: column; align-items: flex-start; }
@@ -675,3 +677,26 @@ footer {
     .content-block { padding: 22px 20px; }
     .project-header { flex-direction: column; }
 }
+
+/* ── HOME SECTIONS (experience / services) ── */
+.home-section {
+    padding: 0 clamp(1.5rem, 5vw, 4rem) clamp(2rem, 5vw, 3.5rem);
+    max-width: 960px;
+}
+.role-meta {
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--muted);
+    margin: -0.4rem 0 1rem;
+}
+.cta-btn {
+    display: inline-block;
+    margin-top: 1.2rem;
+    font-family: var(--mono);
+    font-size: 13px;
+    color: var(--bg);
+    background: var(--accent);
+    padding: 8px 18px;
+    border-radius: 3px;
+}
+.cta-btn:hover { background: var(--accent2); }
