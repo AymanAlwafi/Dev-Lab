@@ -12,7 +12,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Online Notifier — Discord bot that notifies your server when users join voice channels.">
-    <title>Online Notifier — Ayman Alwafi</title>
+    <title data-ar="Online Notifier — أيمن الوافي">Online Notifier — Ayman Alwafi</title>
     <link rel="stylesheet" href="styles.css">
     <script src="theme.js"></script>
     <link rel="icon" type="image/png" href="Online Notifier.png">
@@ -23,10 +23,11 @@
     <nav class="navbar">
         <a href="index.html" class="nav-logo">Ayman<span>.dev</span></a>
         <ul class="nav-links">
-            <li><a href="index.html">home</a></li>
-            <li><a href="index.html#projects">projects</a></li>
+            <li><a href="index.html" data-ar="الرئيسية">home</a></li>
+            <li><a href="index.html#projects" data-ar="المشاريع">projects</a></li>
             <li><a href="https://github.com/AymanAlwafi" target="_blank">github</a></li>
-            <li><a href="Ayman_Alwafi_CV2026.pdf" download class="nav-resume-btn">resume ↓</a></li>
+            <li><a href="Ayman_Alwafi_CV2026.pdf" data-ar="السيرة الذاتية ↓" download class="nav-resume-btn">resume ↓</a></li>
+            <li><button class="lang-toggle" type="button" aria-label="Switch language / تغيير اللغة" data-ar="EN">ع</button></li>
             <li><button class="theme-toggle" type="button" aria-label="Toggle light/dark theme"></button></li>
         </ul>
     </nav>
@@ -34,32 +35,32 @@
     <!-- PAGE CONTENT -->
     <div class="page-wrap">
 
-        <a href="index.html" class="back-link">back to projects</a>
+        <a href="index.html" class="back-link" data-ar="العودة إلى المشاريع">back to projects</a>
 
         <!-- Project header -->
         <div class="project-header">
             <img src="Online Notifier.png" alt="Online Notifier icon" class="project-logo">
             <div class="project-header-text">
                 <h1>Online Notifier</h1>
-                <p>A simple, lightweight Discord bot that instantly notifies your server when someone joins a voice channel.</p>
+                <p data-ar="بوت Discord بسيط وخفيف يُنبّه خادمك فورًا عند انضمام أحد الأعضاء إلى قناة صوتية.">A simple, lightweight Discord bot that instantly notifies your server when someone joins a voice channel.</p>
                 <div class="project-tags">
                     <span class="tag">Python</span>
                     <span class="tag">Discord API</span>
                     <span class="tag">discord.py</span>
-                    <span class="tag">Open source</span>
+                    <span class="tag" data-ar="مفتوح المصدر">Open source</span>
                 </div>
             </div>
         </div>
 
         <!-- About -->
         <div class="content-block">
-            <h2>About</h2>
-            <p>
+            <h2 data-ar="نبذة">About</h2>
+            <p data-ar="Online Notifier بوت Discord بسيط وخفيف يُنبّه خادمك فورًا عند انضمام أحد الأعضاء إلى قناة صوتية. يُبقي الجميع على اطلاع ويزيد التفاعل في خوادم الألعاب أو الدراسة أو الدردشة، إذ يسهّل معرفة من هو نشط الآن.">
                 Online Notifier is a simple, lightweight Discord bot that instantly notifies your server
                 when someone joins a voice channel. It helps keep everyone informed and improves engagement
                 in gaming, study, or chill servers by making it easier to see who's active.
             </p>
-            <p>
+            <p data-ar="كثير من خوادم Discord تبقى هادئة لمجرد أن الأعضاء لا يعرفون من المتصل. واجهت هذه المشكلة في خادمي الخاص، ومن هنا جاءت فكرة البوت. يُنبّه Online Notifier الجميع عند انضمام أحدهم إلى قناة صوتية، فيعيد الانتباه إلى النشاط ويشجّع على المحادثة والمشاركة.">
                 Many Discord servers go quiet simply because members don't know who's online.
                 That was a problem I faced in my own server — and that's where this bot idea came to mind.
                 Online Notifier alerts everyone when someone joins a voice channel, bringing attention
@@ -69,26 +70,26 @@
 
         <!-- Features -->
         <div class="content-block">
-            <h2>Features</h2>
+            <h2 data-ar="المزايا">Features</h2>
             <ul>
-                <li>Sends a notification message when someone joins a voice channel.</li>
-                <li>
+                <li data-ar="يرسل رسالة تنبيه عند انضمام أحد الأعضاء إلى قناة صوتية.">Sends a notification message when someone joins a voice channel.</li>
+                <li data-ar="لاستثناء قنوات معيّنة، يكفي إخفاؤها عن البوت، فلن يراها ولن يرسل تنبيهات بشأنها.">
                     To exclude certain channels, simply hide them from the bot —
                     it won't see them and won't send notifications for them.
                 </li>
-                <li>Lightweight and fast with minimal resource usage.</li>
+                <li data-ar="خفيف وسريع مع استهلاك محدود للموارد.">Lightweight and fast with minimal resource usage.</li>
             </ul>
         </div>
 
         <!-- Setup -->
         <div class="content-block">
-            <h2>Setup</h2>
-            <p>
+            <h2 data-ar="الإعداد">Setup</h2>
+            <p data-ar="بعد دعوة البوت إلى خادمك، حدّد قناة التنبيهات بتنفيذ الأمر التالي داخل القناة التي تريد استقبال التنبيهات فيها:">
                 After inviting the bot to your server, set the notification channel by running
                 the following command inside the channel you want notifications in:
             </p>
             <div class="code-block">!setchannel</div>
-            <p style="margin-top: 14px;">
+            <p style="margin-top: 14px;" data-ar="سيبدأ البوت فورًا بإرسال التنبيهات إلى تلك القناة كلما انضم أحد الأعضاء إلى قناة صوتية.">
                 The bot will immediately start sending notifications to that channel whenever
                 someone joins a voice channel.
             </p>
@@ -98,9 +99,9 @@
         <div class="invite-block">
             <label for="agree-checkbox">
                 <input type="checkbox" id="agree-checkbox">
-                I agree to the <a href="T&C.html" target="_blank" class="terms-link">terms and conditions</a>
+                <span data-ar='أوافق على <a href="T&amp;C.html" target="_blank" class="terms-link">الشروط والأحكام</a>'>I agree to the <a href="T&C.html" target="_blank" class="terms-link">terms and conditions</a></span>
             </label>
-            <button class="invite-btn" id="invite-btn" onclick="inviteBot()">
+            <button class="invite-btn" id="invite-btn" onclick="inviteBot()" data-ar="دعوة إلى Discord ↖">
                 Invite to Discord ↗
             </button>
         </div>
@@ -109,9 +110,9 @@
 
     <!-- FOOTER -->
     <footer>
-        <div class="footer-copy">© 2026 <span>Ayman Alwafi</span></div>
+        <div class="footer-copy" data-ar="© 2026 <span>أيمن الوافي</span>">© 2026 <span>Ayman Alwafi</span></div>
         <ul class="footer-links">
-            <li><a href="mailto:ayman.yousef.alwafi@gmail.com">email</a></li>
+            <li><a href="mailto:ayman.yousef.alwafi@gmail.com" data-ar="البريد">email</a></li>
             <li><a href="https://github.com/AymanAlwafi" target="_blank">github</a></li>
             <li><a href="https://www.linkedin.com/in/ayman-alwafi-b56862327" target="_blank">linkedin</a></li>
         </ul>

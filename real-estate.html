@@ -12,7 +12,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Saudi Real Estate AI — Data Mining course project using Random Forest to classify property values.">
-    <title>Saudi Real Estate AI — Ayman Alwafi</title>
+    <title data-ar="Saudi Real Estate AI — أيمن الوافي">Saudi Real Estate AI — Ayman Alwafi</title>
     <link rel="stylesheet" href="styles.css">
     <script src="theme.js"></script>
     <link rel="icon" type="image/png" href="circle-scooter.png">
@@ -124,10 +124,11 @@
     <nav class="navbar">
         <a href="index.html" class="nav-logo">Ayman<span>.dev</span></a>
         <ul class="nav-links">
-            <li><a href="index.html">home</a></li>
-            <li><a href="index.html#projects">projects</a></li>
+            <li><a href="index.html" data-ar="الرئيسية">home</a></li>
+            <li><a href="index.html#projects" data-ar="المشاريع">projects</a></li>
             <li><a href="https://github.com/AymanAlwafi" target="_blank">github</a></li>
-            <li><a href="Ayman_Alwafi_CV2026.pdf" download class="nav-resume-btn">resume ↓</a></li>
+            <li><a href="Ayman_Alwafi_CV2026.pdf" data-ar="السيرة الذاتية ↓" download class="nav-resume-btn">resume ↓</a></li>
+            <li><button class="lang-toggle" type="button" aria-label="Switch language / تغيير اللغة" data-ar="EN">ع</button></li>
             <li><button class="theme-toggle" type="button" aria-label="Toggle light/dark theme"></button></li>
         </ul>
     </nav>
@@ -135,13 +136,13 @@
     <!-- PAGE CONTENT -->
     <div class="page-wrap">
 
-        <a href="index.html" class="back-link">back to projects</a>
+        <a href="index.html" class="back-link" data-ar="العودة إلى المشاريع">back to projects</a>
 
         <!-- Project header -->
         <div class="project-header">
             <div class="project-header-text">
                 <h1>Saudi Real Estate AI</h1>
-                <p>
+                <p data-ar="مشروع تعلّم آلي يصنّف إعلانات العقارات السعودية إلى «معقولة السعر» أو «عالية القيمة» باستخدام Random Forest، أُنجز كمشروع نهائي لمقرر التنقيب في البيانات.">
                     Machine learning project that classifies Saudi property listings
                     as "Affordable" or "High-Value" using Random Forest — built as a
                     Data Mining course final project.
@@ -158,13 +159,13 @@
 
         <!-- About -->
         <div class="content-block">
-            <h2>About</h2>
-            <p>
+            <h2 data-ar="نبذة">About</h2>
+            <p data-ar="كان هذا المشروع النهائي لمقرر CIS 517 (التنقيب في البيانات) في جامعة الإمام عبدالرحمن بن فيصل. وكان الهدف تطبيق مسار التنقيب في البيانات كاملًا على بيانات حقيقية: التنظيف، والمعالجة المسبقة، وبناء النماذج وضبطها، وتفسير النتائج.">
                 This was the final project for CIS 517 — Data Mining, at Imam Abdulrahman bin Faisal University.
                 The goal was to apply the full data mining pipeline on a real-world dataset:
                 cleaning, preprocessing, building models, tuning them, and interpreting the results.
             </p>
-            <p>
+            <p data-ar="عملنا على مجموعة بيانات من Kaggle تضم أكثر من 5,000 إعلان عقاري سعودي، وقد حملت تحديات عدة: ترميز النصوص العربية، والقيم المفقودة، والقيم المتطرفة الناتجة عن العقارات التجارية، والتوزيع شديد الالتواء للأسعار. وكانت النتيجة مصنّف Random Forest حقق دقة 87.6% ودرجة AUC بلغت 0.95.">
                 We worked with a dataset of 5,000+ Saudi real estate listings from Kaggle,
                 which came with challenges: Arabic text encoding, missing values, extreme
                 outliers from commercial properties, and heavily skewed price distributions.
@@ -175,30 +176,30 @@
 
         <!-- Methodology -->
         <div class="content-block">
-            <h2>Methodology</h2>
+            <h2 data-ar="المنهجية">Methodology</h2>
             <ul>
-                <li>
+                <li data-ar='<strong style="color: var(--text);">تنظيف البيانات —</strong> معالجة ترميز UTF-8-SIG للنصوص العربية، وحذف الأعمدة غير المفيدة (المعرّفات والروابط والصور)، وترميز أسماء المدن كأرقام لتتوافق مع النماذج.'>
                     <strong style="color: var(--text);">Data Cleaning —</strong>
                     Handled UTF-8-SIG Arabic encoding, dropped irrelevant columns (IDs, URLs, images),
                     and encoded city names as integers for model compatibility.
                 </li>
-                <li>
+                <li data-ar='<strong style="color: var(--text);">إزالة القيم المتطرفة —</strong> تطبيق طريقة IQR على مساحة العقار لاستبعاد القيم المتطرفة (المباني التجارية والقصور) التي كانت تشوّه التوزيع، فانخفضت البيانات من نحو 5,200 إلى نحو 4,850 سجلًا صالحًا.'>
                     <strong style="color: var(--text);">Outlier Removal —</strong>
                     Applied the IQR method on property area to remove extreme values
                     (commercial buildings, palaces) that skewed the distribution.
                     Dataset reduced from ~5,200 to ~4,850 usable records.
                 </li>
-                <li>
+                <li data-ar='<strong style="color: var(--text);">هندسة المتغير الهدف —</strong> تحويل السعر من قيمة مستمرة إلى هدف تصنيف ثنائي: 0 (معقول السعر) للإعلانات عند الوسيط أو دونه، و1 (عالي القيمة) لما فوقه.'>
                     <strong style="color: var(--text);">Target Engineering —</strong>
                     Converted continuous price into a binary classification target:
                     0 (Affordable) for listings at or below the median, 1 (High-Value) above it.
                 </li>
-                <li>
+                <li data-ar='<strong style="color: var(--text);">مقارنة النماذج —</strong> تدريب ثلاثة نماذج وضبطها باستخدام GridSearchCV مع تحقق متقاطع من 5 طيّات: Logistic Regression بدقة 80.06%، وDecision Tree بدقة 83.99%، وRandom Forest بدقة 87.61%.'>
                     <strong style="color: var(--text);">Model Comparison —</strong>
                     Trained and tuned Logistic Regression (80.06%), Decision Tree (83.99%),
                     and Random Forest (87.61%) using GridSearchCV with 5-fold cross-validation.
                 </li>
-                <li>
+                <li data-ar='<strong style="color: var(--text);">أبرز نتيجة —</strong> كانت مساحة العقار وموقع المدينة أهم محددات السعر، إذ شكّلا نحو 70% من أهمية الخصائص في نموذج Random Forest.'>
                     <strong style="color: var(--text);">Key Finding —</strong>
                     Property area and city location were the dominant price drivers,
                     accounting for ~70% of the Random Forest's feature importance.
@@ -208,8 +209,8 @@
 
         <!-- Results -->
         <div class="content-block">
-            <h2>Results</h2>
-            <p>
+            <h2 data-ar="النتائج">Results</h2>
+            <p data-ar="تفوّق Random Forest على النموذجين الأساسيين؛ إذ قلّلت مجموعته المكوّنة من 50 شجرة قرار (بعمق أقصى 10) من التباين، وتعاملت مع العلاقة غير الخطية بين موقع المدينة والسعر التي عجز Logistic Regression عن التقاطها.">
                 Random Forest outperformed both baseline models. Its ensemble of 50 decision trees
                 (max depth = 10) reduced variance and handled the non-linear relationship between
                 city location and price that Logistic Regression couldn't capture.
@@ -217,19 +218,19 @@
             <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-top: 16px;">
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
                     <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);">87.6%</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;">Accuracy</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="الدقة">Accuracy</span>
                 </div>
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
                     <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);">0.95</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;">AUC Score</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="درجة AUC">AUC Score</span>
                 </div>
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
-                    <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);">5K+</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;">Listings</span>
+                    <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);" dir="ltr">5K+</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="إعلان">Listings</span>
                 </div>
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
                     <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);">50</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;">Trees (RF)</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="شجرة (RF)">Trees (RF)</span>
                 </div>
             </div>
         </div>
@@ -238,11 +239,11 @@
         <a class="preview-block" href="https://aymanalwafi.github.io/Saudi-Real-State-Analysis/" target="_blank">
             <div class="preview-label">
                 <div class="preview-label-left">
-                    <span class="preview-eyebrow">live project page</span>
-                    <span class="preview-title">Saudi Real Estate AI — Full Report</span>
+                    <span class="preview-eyebrow" data-ar="صفحة المشروع">live project page</span>
+                    <span class="preview-title" data-ar="Saudi Real Estate AI — التقرير الكامل">Saudi Real Estate AI — Full Report</span>
                     <span class="preview-url">aymanalwafi.github.io/Saudi-Real-State-Analysis</span>
                 </div>
-                <span class="preview-arrow">↗</span>
+                <span class="preview-arrow" data-ar="↖">↗</span>
             </div>
             <div class="preview-window">
                 <iframe
@@ -255,7 +256,7 @@
             </div>
             <div class="preview-footer">
                 <div class="preview-dot"></div>
-                <span>Click to open the full interactive report with charts and model results</span>
+                <span data-ar="اضغط لفتح التقرير التفاعلي الكامل مع الرسوم البيانية ونتائج النموذج">Click to open the full interactive report with charts and model results</span>
             </div>
         </a>
 
@@ -263,9 +264,9 @@
 
     <!-- FOOTER -->
     <footer>
-        <div class="footer-copy">© 2026 <span>Ayman Alwafi</span></div>
+        <div class="footer-copy" data-ar="© 2026 <span>أيمن الوافي</span>">© 2026 <span>Ayman Alwafi</span></div>
         <ul class="footer-links">
-            <li><a href="mailto:ayman.yousef.alwafi@gmail.com">email</a></li>
+            <li><a href="mailto:ayman.yousef.alwafi@gmail.com" data-ar="البريد">email</a></li>
             <li><a href="https://github.com/AymanAlwafi" target="_blank">github</a></li>
             <li><a href="https://www.linkedin.com/in/ayman-alwafi-b56862327" target="_blank">linkedin</a></li>
         </ul>
