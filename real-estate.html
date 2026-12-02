@@ -144,7 +144,7 @@
         <div class="project-header">
             <div class="project-header-text">
                 <h1>Saudi Real Estate AI</h1>
-                <p data-ar="مشروع تعلّم آلي يصنّف إعلانات العقارات السعودية إلى «معقولة السعر» أو «عالية القيمة» باستخدام Random Forest، أُنجز كمشروع نهائي لمقرر التنقيب في البيانات.">
+                <p data-ar="نموذج تعلّم آلي يصنّف الإعلانات العقارية في المملكة إلى «اقتصادية» أو «مرتفعة القيمة» باستخدام خوارزمية الغابة العشوائية (Random Forest)، ضمن المشروع النهائي لمقرر التنقيب في البيانات.">
                     Machine learning project that classifies Saudi property listings
                     as "Affordable" or "High-Value" using Random Forest — built as a
                     Data Mining course final project.
@@ -162,12 +162,12 @@
         <!-- About -->
         <div class="content-block">
             <h2 data-ar="نبذة">About</h2>
-            <p data-ar="كان هذا المشروع النهائي لمقرر CIS 517 (التنقيب في البيانات) في جامعة الإمام عبدالرحمن بن فيصل. وكان الهدف تطبيق مسار التنقيب في البيانات كاملًا على بيانات حقيقية: التنظيف، والمعالجة المسبقة، وبناء النماذج وضبطها، وتفسير النتائج.">
+            <p data-ar="مشروع نهائي لمقرر التنقيب في البيانات (CIS 517) في جامعة الإمام عبدالرحمن بن فيصل، هدفه تطبيق مراحل التنقيب في البيانات كاملة على بيانات حقيقية: تنظيف البيانات وتجهيزها، ثم بناء النماذج وضبط معاملاتها، وأخيرًا تحليل النتائج وتفسيرها.">
                 This was the final project for CIS 517 — Data Mining, at Imam Abdulrahman bin Faisal University.
                 The goal was to apply the full data mining pipeline on a real-world dataset:
                 cleaning, preprocessing, building models, tuning them, and interpreting the results.
             </p>
-            <p data-ar="عملنا على مجموعة بيانات من Kaggle تضم أكثر من 5,000 إعلان عقاري سعودي، وقد حملت تحديات عدة: ترميز النصوص العربية، والقيم المفقودة، والقيم المتطرفة الناتجة عن العقارات التجارية، والتوزيع شديد الالتواء للأسعار. وكانت النتيجة مصنّف Random Forest حقق دقة 87.6% ودرجة AUC بلغت 0.95.">
+            <p data-ar="اعتمدنا على مجموعة بيانات من Kaggle تضم أكثر من 5,000 إعلان عقاري سعودي، وواجهتنا فيها تحديات عدة: مشكلات في ترميز النصوص العربية، وقيم مفقودة، وقيم شاذة مصدرها العقارات التجارية، وتوزيع أسعار شديد الالتواء. وانتهى العمل بنموذج Random Forest حقق دقة 87.6% وقيمة AUC بلغت 0.95.">
                 We worked with a dataset of 5,000+ Saudi real estate listings from Kaggle,
                 which came with challenges: Arabic text encoding, missing values, extreme
                 outliers from commercial properties, and heavily skewed price distributions.
@@ -180,28 +180,28 @@
         <div class="content-block">
             <h2 data-ar="المنهجية">Methodology</h2>
             <ul>
-                <li data-ar='<strong style="color: var(--text);">تنظيف البيانات —</strong> معالجة ترميز UTF-8-SIG للنصوص العربية، وحذف الأعمدة غير المفيدة (المعرّفات والروابط والصور)، وترميز أسماء المدن كأرقام لتتوافق مع النماذج.'>
+                <li data-ar='<strong style="color: var(--text);">تنظيف البيانات —</strong> معالجة ترميز النصوص العربية (UTF-8-SIG)، وحذف الأعمدة غير المفيدة للتحليل كالمعرّفات والروابط والصور، وتحويل أسماء المدن إلى قيم رقمية ليتمكن النموذج من التعامل معها.'>
                     <strong style="color: var(--text);">Data Cleaning —</strong>
                     Handled UTF-8-SIG Arabic encoding, dropped irrelevant columns (IDs, URLs, images),
                     and encoded city names as integers for model compatibility.
                 </li>
-                <li data-ar='<strong style="color: var(--text);">إزالة القيم المتطرفة —</strong> تطبيق طريقة IQR على مساحة العقار لاستبعاد القيم المتطرفة (المباني التجارية والقصور) التي كانت تشوّه التوزيع، فانخفضت البيانات من نحو 5,200 إلى نحو 4,850 سجلًا صالحًا.'>
+                <li data-ar='<strong style="color: var(--text);">معالجة القيم الشاذة —</strong> استخدام طريقة المدى الربيعي (IQR) على مساحة العقار لاستبعاد القيم المتطرفة، كالمباني التجارية والقصور، التي كانت تشوّه التوزيع؛ فانخفض عدد السجلات الصالحة من نحو 5,200 إلى نحو 4,850.'>
                     <strong style="color: var(--text);">Outlier Removal —</strong>
                     Applied the IQR method on property area to remove extreme values
                     (commercial buildings, palaces) that skewed the distribution.
                     Dataset reduced from ~5,200 to ~4,850 usable records.
                 </li>
-                <li data-ar='<strong style="color: var(--text);">هندسة المتغير الهدف —</strong> تحويل السعر من قيمة مستمرة إلى هدف تصنيف ثنائي: 0 (معقول السعر) للإعلانات عند الوسيط أو دونه، و1 (عالي القيمة) لما فوقه.'>
+                <li data-ar='<strong style="color: var(--text);">تحديد المتغير المستهدف —</strong> تحويل السعر من قيمة رقمية مستمرة إلى تصنيف ثنائي: 0 (اقتصادي) للعقارات التي سعرها عند الوسيط أو أقل، و1 (مرتفع القيمة) لما يزيد عليه.'>
                     <strong style="color: var(--text);">Target Engineering —</strong>
                     Converted continuous price into a binary classification target:
                     0 (Affordable) for listings at or below the median, 1 (High-Value) above it.
                 </li>
-                <li data-ar='<strong style="color: var(--text);">مقارنة النماذج —</strong> تدريب ثلاثة نماذج وضبطها باستخدام GridSearchCV مع تحقق متقاطع من 5 طيّات: Logistic Regression بدقة 80.06%، وDecision Tree بدقة 83.99%، وRandom Forest بدقة 87.61%.'>
+                <li data-ar='<strong style="color: var(--text);">مقارنة النماذج —</strong> تدريب ثلاثة نماذج وضبط معاملاتها باستخدام GridSearchCV مع التحقق المتقاطع (5-fold): الانحدار اللوجستي (Logistic Regression) بدقة 80.06%، وشجرة القرار (Decision Tree) بدقة 83.99%، والغابة العشوائية (Random Forest) بدقة 87.61%.'>
                     <strong style="color: var(--text);">Model Comparison —</strong>
                     Trained and tuned Logistic Regression (80.06%), Decision Tree (83.99%),
                     and Random Forest (87.61%) using GridSearchCV with 5-fold cross-validation.
                 </li>
-                <li data-ar='<strong style="color: var(--text);">أبرز نتيجة —</strong> كانت مساحة العقار وموقع المدينة أهم محددات السعر، إذ شكّلا نحو 70% من أهمية الخصائص في نموذج Random Forest.'>
+                <li data-ar='<strong style="color: var(--text);">أبرز النتائج —</strong> مساحة العقار والمدينة هما أكثر العوامل تأثيرًا في السعر، إذ يمثلان نحو 70% من أهمية الخصائص في نموذج الغابة العشوائية.'>
                     <strong style="color: var(--text);">Key Finding —</strong>
                     Property area and city location were the dominant price drivers,
                     accounting for ~70% of the Random Forest's feature importance.
@@ -212,7 +212,7 @@
         <!-- Results -->
         <div class="content-block">
             <h2 data-ar="النتائج">Results</h2>
-            <p data-ar="تفوّق Random Forest على النموذجين الأساسيين؛ إذ قلّلت مجموعته المكوّنة من 50 شجرة قرار (بعمق أقصى 10) من التباين، وتعاملت مع العلاقة غير الخطية بين موقع المدينة والسعر التي عجز Logistic Regression عن التقاطها.">
+            <p data-ar="تفوّق نموذج الغابة العشوائية على النموذجين الآخرين؛ فاعتماده على 50 شجرة قرار (بعمق أقصى 10) قلّل التباين، ومكّنه من التقاط العلاقة غير الخطية بين المدينة والسعر، وهي علاقة لم يستطع الانحدار اللوجستي تمثيلها.">
                 Random Forest outperformed both baseline models. Its ensemble of 50 decision trees
                 (max depth = 10) reduced variance and handled the non-linear relationship between
                 city location and price that Logistic Regression couldn't capture.
@@ -224,15 +224,15 @@
                 </div>
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
                     <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);">0.95</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="درجة AUC">AUC Score</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="قيمة AUC">AUC Score</span>
                 </div>
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
                     <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);" dir="ltr">5K+</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="إعلان">Listings</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="إعلان عقاري">Listings</span>
                 </div>
                 <div style="background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 16px 20px;">
                     <span style="font-family: var(--mono); font-size: 22px; font-weight: 700; color: var(--accent);">50</span>
-                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="شجرة (RF)">Trees (RF)</span>
+                    <span style="display: block; font-size: 12px; color: var(--muted); margin-top: 4px;" data-ar="شجرة قرار">Trees (RF)</span>
                 </div>
             </div>
         </div>
@@ -258,7 +258,7 @@
             </div>
             <div class="preview-footer">
                 <div class="preview-dot"></div>
-                <span data-ar="اضغط لفتح التقرير التفاعلي الكامل مع الرسوم البيانية ونتائج النموذج">Click to open the full interactive report with charts and model results</span>
+                <span data-ar="افتح التقرير التفاعلي الكامل مع الرسوم البيانية ونتائج النموذج">Click to open the full interactive report with charts and model results</span>
             </div>
         </a>
 
