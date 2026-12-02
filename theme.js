@@ -7,3 +7,19 @@ document.addEventListener('click', function (e) {
     else delete document.documentElement.dataset.theme;
     localStorage.setItem('theme', dark ? 'dark' : 'light');
 });
+
+// GA4: count contact clicks (email, GitHub, LinkedIn, resume) as one "contact_click" event.
+document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a || !window.gtag) return;
+    var h = a.getAttribute('href');
+    var method = h.indexOf('mailto:') === 0 ? 'email'
+        : /github\.com/.test(h) ? 'github'
+        : /linkedin\.com/.test(h) ? 'linkedin'
+        : /\.pdf$/i.test(h) ? 'resume' : null;
+    if (!method) return;
+    gtag('event', 'contact_click', {
+        method: method,
+        link_location: a.closest('nav') ? 'navbar' : a.closest('footer') ? 'footer' : 'get_in_touch'
+    });
+});
