@@ -36,7 +36,7 @@ document.addEventListener('click', function (e) {
     var method = h.indexOf('mailto:') === 0 ? 'email'
         : /github\.com/.test(h) ? 'github'
         : /linkedin\.com/.test(h) ? 'linkedin'
-        : /\.pdf$/i.test(h) ? 'resume' : null;
+        : /\.pdf(\?|$)/i.test(h) ? 'resume' : null;
     if (!method) return;
     gtag('event', 'contact_click', {
         method: method,
